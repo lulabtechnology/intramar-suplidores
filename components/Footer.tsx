@@ -47,9 +47,15 @@ export default function Footer() {
           </div>
         </div>
 
-        <p className="mt-8 text-xs text-slate-500">
-          © {new Date().getFullYear()} {site.company}. Todos los derechos reservados.
-        </p>
+        <div className="mt-8 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-3 border-t border-slate-200/70 pt-5 text-xs text-slate-600">
+          <p>© {new Date().getFullYear()} {site.company} Todos los derechos reservados.</p>
+          <a
+            href="https://lulabtech.com/"
+            className="font-semibold text-sky-800 underline underline-offset-2 hover:text-sky-950"
+          >
+            Desarrollado por Lulab Technology <span className="font-normal">(lulabtech.com)</span>
+          </a>
+        </div>
       </Container>
     </footer>
   );

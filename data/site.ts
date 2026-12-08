@@ -22,7 +22,7 @@ export const site = {
   emails: ["intramar28@gmail.com", "ventas@intramars.com"],
 
   images: {
-    logo: "/images/brand/intramar-logo.png",
+    logo: "/images/brand/intramar-logo-retocado.png",
     astra: "/images/brand/astra-logo.png",
     hero: "/images/hero/hero.jpg",
     warehouse1: "/images/warehouse/warehouse-01.jpg",
