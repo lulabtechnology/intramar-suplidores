@@ -10,7 +10,7 @@ export default function QuoteCTA({
   description?: string;
 }) {
   const wa = buildWhatsAppLink(site.whatsappPhone, "Hola, necesito una cotización. ¿Me pueden ayudar?");
-  const emailPrimary = site.emails[1];
+  const emailPrimary = site.emails[0];
 
   return (
     <div className="rounded-2xl border border-white/10 bg-white/5 p-6">

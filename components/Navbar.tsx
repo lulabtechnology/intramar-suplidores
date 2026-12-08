@@ -13,7 +13,7 @@ export default function Navbar() {
 
   const links = [
     { href: "/products", label: "Productos" },
-    { href: "/about", label: "Sobre" },
+    { href: "/about", label: "Sobre Intramar" },
     { href: "/contact", label: "Contacto" },
   ];
 
@@ -21,19 +21,18 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/85 backdrop-blur-md">
       <Container className="flex items-center justify-between py-3">
         <Link href="/" className="flex items-center gap-3">
-          {/* LOGO MÁS GRANDE */}
           <Image
-            src="/images/brand/intramar-logo.png"
-            alt="INTRAMAR"
+            src={site.images.logo}
+            alt={site.name}
             width={260}
             height={70}
             priority
-            className="h-12 w-auto md:h-14"
+            className="h-auto w-40 sm:w-48"
           />
         </Link>
 
         {/* Desktop */}
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav aria-label="Menú principal" className="hidden items-center gap-8 md:flex">
           {links.map((l) => (
             <Link
               key={l.href}
@@ -52,7 +51,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile (sin JS) */}
-        <details className="group md:hidden">
+        <details className="relative md:hidden">
           <summary className="list-none cursor-pointer rounded-xl border border-slate-200 bg-white px-3 py-2 text-slate-700 shadow-sm">
             <span className="inline-flex items-center gap-2">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -67,7 +66,7 @@ export default function Navbar() {
             </span>
           </summary>
 
-          <div className="mt-3 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm">
+          <div className="absolute right-0 top-full mt-3 w-52 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm">
             <div className="flex flex-col gap-2">
               {links.map((l) => (
                 <Link

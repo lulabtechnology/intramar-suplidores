@@ -1,23 +1,16 @@
 import type { MetadataRoute } from "next";
 import { catalog } from "@/data/catalog";
+import { site } from "@/data/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
-
   const staticRoutes = [
-    "",
+    "/",
     "/products",
     "/about",
     "/contact"
-  ].map((p) => ({
-    url: `${base}${p}`,
-    lastModified: new Date()
-  }));
+  ];
 
-  const categoryRoutes = catalog.map((c) => ({
-    url: `${base}/products/${c.slug}`,
-    lastModified: new Date()
-  }));
+  const categoryRoutes = catalog.map((category) => `/products/${category.slug}`);
 
-  return [...staticRoutes, ...categoryRoutes];
+  return [...staticRoutes, ...categoryRoutes].map((path) => ({ url: `${site.url}${path}` }));
 }

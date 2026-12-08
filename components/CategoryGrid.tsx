@@ -5,7 +5,7 @@ import { catalog } from "@/data/catalog";
 
 export default function CategoryGrid() {
   return (
-    <section id="categories" className="border-t border-slate-200/70 bg-transparent">
+    <section id="categories" className="scroll-mt-24 border-t border-slate-200/70 bg-transparent">
       <Container className="py-16">
         <FadeIn>
           <p className="text-xs font-bold tracking-[0.22em] text-slate-500">CATEGORÍAS</p>
@@ -23,10 +23,10 @@ export default function CategoryGrid() {
               <Link href={`/products/${c.slug}`} className="surface surface-hover block p-6">
                 <div className="flex items-start justify-between gap-4">
                   <div>
-                    <p className="text-sm font-extrabold text-slate-900">{c.name}</p>
-                    <p className="mt-1 text-sm text-slate-700">Ver listado de productos</p>
+                    <h3 className="text-base font-extrabold text-slate-900">{c.name}</h3>
+                    <p className="mt-1 text-sm text-slate-700">{c.description}</p>
                   </div>
-                  <span className="text-slate-500">↗</span>
+                  <span aria-hidden="true" className="text-slate-500">↗</span>
                 </div>
                 <p className="mt-3 text-sm text-slate-700">
                   {c.items.slice(0, 5).join(", ")}

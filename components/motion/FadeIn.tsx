@@ -17,8 +17,8 @@ export default function FadeIn({
   return (
     <motion.div
       className={cn(className)}
-      initial={reduce ? { opacity: 1 } : { opacity: 0, y: 14 }}
-      whileInView={reduce ? { opacity: 1 } : { opacity: 1, y: 0 }}
+      initial={{ y: reduce ? 0 : 10 }}
+      whileInView={{ y: 0 }}
       transition={reduce ? { duration: 0 } : { duration: 0.6, ease: "easeOut", delay }}
       viewport={{ once: true, amount: 0.2 }}
     >

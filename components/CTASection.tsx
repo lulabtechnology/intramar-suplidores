@@ -13,11 +13,11 @@ export default function CTASection() {
         <FadeIn>
           <div className="surface overflow-hidden p-8 md:p-10">
             <div className="hairline" />
-            <h3 className="mt-6 text-2xl font-extrabold tracking-tight text-slate-900 md:text-3xl">
-              ¿Necesitas una cotización rápida?
-            </h3>
+            <h2 className="mt-6 text-2xl font-extrabold tracking-tight text-slate-900 md:text-3xl">
+              Solicita una cotización al por mayor
+            </h2>
             <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-700">
-              Escríbenos por WhatsApp o envíanos un email con la categoría y el listado de productos que necesitas.
+              Envíanos los productos, las cantidades y el destino de entrega por WhatsApp o correo.
             </p>
 
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">

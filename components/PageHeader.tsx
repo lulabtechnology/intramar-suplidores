@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Container from "@/components/Container";
+import Breadcrumbs, { type Breadcrumb } from "@/components/Breadcrumbs";
 
 type Props = {
   eyebrow?: string;
   title: string;
   description?: string;
-  breadcrumb?: string;
+  breadcrumbs?: Breadcrumb[];
   imageSrc?: string;
   imageAlt?: string;
   /**
@@ -19,9 +20,9 @@ export default function PageHeader({
   eyebrow,
   title,
   description,
-  breadcrumb,
+  breadcrumbs,
   imageSrc,
-  imageAlt = "Header image",
+  imageAlt = "",
   imageFit = "cover",
 }: Props) {
   return (
@@ -33,7 +34,7 @@ export default function PageHeader({
             src={imageSrc}
             alt={imageAlt}
             fill
-            priority={false}
+            sizes="100vw"
             className={imageFit === "cover" ? "object-cover" : "object-contain"}
           />
           {/* Light overlay so text always reads */}
@@ -44,9 +45,7 @@ export default function PageHeader({
       )}
 
       <Container className="relative py-12 md:py-16">
-        {breadcrumb ? (
-          <p className="text-xs font-medium text-slate-500">{breadcrumb}</p>
-        ) : null}
+        {breadcrumbs && <Breadcrumbs items={breadcrumbs} />}
 
         {eyebrow ? (
           <p className="mt-3 text-xs font-bold tracking-[0.22em] text-slate-500">

@@ -80,8 +80,6 @@ body { background: #f7fbff; }
 }
 .skip-link:focus{ left:12px; }
 
-:focus-visible{ outline: none; }
-
 @media (prefers-reduced-motion: reduce){
   .marquee{ animation: none !important; transform: none !important; }
   .animate-blobSlow,.animate-blobSlow2,.animate-blobSlow3{ animation: none !important; }

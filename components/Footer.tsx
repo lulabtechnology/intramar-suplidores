@@ -18,19 +18,20 @@ export default function Footer() {
 
           <div className="rounded-2xl border border-slate-200 bg-white/70 p-6">
             <p className="text-xs font-bold tracking-[0.22em] text-slate-500">
-              CONTACTO (WHATSAPP)
+              Teléfonos
             </p>
-            <p className="mt-3 text-sm font-semibold text-slate-800">
-              {site.whatsappPhone}
-            </p>
-            <p className="mt-2 text-sm font-semibold text-slate-800">
-              {site.phones[1]}
-            </p>
+            <ul className="mt-3 space-y-2 text-sm font-semibold text-slate-800">
+              {site.phones.map((phone) => (
+                <li key={phone}>
+                  <a href={`tel:${phone.replace(/[^\d+]/g, "")}`} className="hover:underline">{phone}</a>
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div className="rounded-2xl border border-slate-200 bg-white/70 p-6">
             <p className="text-xs font-bold tracking-[0.22em] text-slate-500">
-              EMAIL
+              Correo electrónico
             </p>
             <div className="mt-3 space-y-2">
               {site.emails.map((e) => (
