@@ -45,6 +45,11 @@ export const products = {
     image: "/images/products/astra-motosierra.jpg",
     description: "Herramienta motorizada para trabajos agrícolas.",
   },
+  backpackSprayer: {
+    name: "Mochila de fumigación ASTRA de 20 litros",
+    image: "/images/products/astra-mochila-fumigacion-20-litros.jpg",
+    description: "Pulverizador de mochila para uso agrícola y doméstico.",
+  },
   moistureMeter: {
     name: "Medidor de humedad de granos ASTRA",
     image: "/images/products/astra-medidor-humedad.jpg",
@@ -187,6 +192,7 @@ export const catalog: CatalogCategory[] = [
     name: "Maquinaria e insumos agrícolas",
     description: "Maquinaria ASTRA, herramientas, mochilas de fumigación e insumos para proyectos agrícolas.",
     items: [
+      products.backpackSprayer.name,
       products.chainsaw.name,
       products.agriculturalEquipment.name,
       products.moistureMeter.name,
@@ -201,7 +207,7 @@ export const catalog: CatalogCategory[] = [
       "Granos",
       "Semillas",
     ],
-    photos: [products.agriculturalEquipment, products.chainsaw, products.moistureMeter],
+    photos: [products.backpackSprayer, products.agriculturalEquipment, products.chainsaw, products.moistureMeter],
   },
   {
     slug: "laboratorio-hospital",
